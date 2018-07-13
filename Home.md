@@ -11,5 +11,14 @@ The update, change or additions in questions, preferences, profile or info is go
 - Using, for now, 4 components of SynFunsion
 - Many unused files yet 
 
+![](https://github.com/pebertli/Candidate/blob/master/Candidate/Candidate/Snap/Capture1.PNG)
+
+![](https://github.com/pebertli/Candidate/blob/master/Candidate/Candidate/Snap/Capture2.PNG)
+
+![](https://github.com/pebertli/Candidate/blob/master/Candidate/Candidate/Snap/Capture3.PNG)
+
+![](https://github.com/pebertli/Candidate/blob/master/Candidate/Candidate/Snap/Capture4.PNG)
+
+
 
 
